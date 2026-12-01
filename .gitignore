@@ -1,2 +1,6 @@
-.pio/
-.vscode/
+.pio
+.vscode
+.DS_Store
+/src/
+/data/
+.gitignore.optional
