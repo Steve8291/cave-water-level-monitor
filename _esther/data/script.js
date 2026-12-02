@@ -1,3 +1,34 @@
+// 【插在最前面】连接 ESP32 并接收最新水位数据
+var gateway = `ws://${window.location.hostname}/ws`;
+var websocket;
+
+function initWebSocket() {
+    websocket = new WebSocket(gateway);
+    websocket.onopen = () => {
+        document.getElementById('ws-status-dot')?.classList.add('connected'); // 连上后小圆点变绿
+        websocket.send("getReadings"); // 刚连上时，向 ESP32 要一次最新数据
+    };
+    websocket.onclose = () => {
+        document.getElementById('ws-status-dot')?.classList.remove('connected'); // 断开后变红
+        setTimeout(initWebSocket, 2000); // 2秒后自动重连
+    };
+    websocket.onmessage = (event) => {
+        var myObj = JSON.parse(event.data); // 拆开 ESP32 发来的数据包
+        if (myObj.time) document.getElementById('last-time').textContent = myObj.time; // 更新时间
+        if (myObj.water) document.getElementById('last-water').innerHTML = `${myObj.water} <small>cm</small>`; // 更新水位
+    };
+}
+
+// 用来向 ESP32 发指令的小工具
+function sendCommand(cmd) {
+    if (websocket && websocket.readyState === WebSocket.OPEN) {
+        websocket.send(cmd);
+    }
+}
+
+    // 以上一改
+
+
 // 1. 按钮高亮切换与硬件控制逻辑 / Toggle active button state & trigger hardware action
 function toggleLED(buttonNumber) {
     // 清除所有主按钮的高亮类 / Remove 'active' class from all primary buttons
@@ -16,6 +47,9 @@ function toggleLED(buttonNumber) {
 
 // 2. 页面加载完成后绑定弹窗与确认交互 / Bind modal open/close & confirmation handlers on DOMContentLoaded
 document.addEventListener('DOMContentLoaded', () => {
+    initWebSocket();//一改
+
+
     // 点击带有 data-dialog 的按钮时打开对应弹窗 / Open matching modal when a [data-dialog] button is clicked
     const dialogButtons = document.querySelectorAll('button[data-dialog]');
     dialogButtons.forEach(button => {
@@ -61,6 +95,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // 点击 "YES" 执行基准水位归零校准 / Execute base water level recalibration on "YES"
     if (btnYes) {
         btnYes.addEventListener('click', () => {
+            sendCommand('CALIBRATE_ZERO');
+            //一改
+
             // 可在此处向设备发送校准指令（例如 fetch('/calibrate')） / Send recalibrate command to device here
             console.log('Recalibrating Water Base Level...');
             

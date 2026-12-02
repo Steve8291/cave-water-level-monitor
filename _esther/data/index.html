@@ -25,15 +25,17 @@
                 <div class="status-header">
                     <span class="status-title">Last Data</span>
                     <!-- 在线状态指示绿点 / Live status indicator dot -->
-                    <span class="live-dot"></span>
+                    <span class="live-dot" id="ws-status-dot" title="Disconnected"></span>
                 </div>
-                <div class="status-time" id="last-time">Nov 9 12:40 PM</div>
+                <div class="status-time" id="last-time">Waiting for device...</div>
+                <!-- 28,30一改 -->
                 <div class="status-metric">
                     <svg class="water-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                         <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
                     </svg>
                     <span class="metric-label">Water:</span>
-                    <span class="metric-value" id="last-water">142.5 <small>cm</small></span>
+                    <span class="metric-value" id="last-water">--.- <small>cm</small></span>
+                    <!-- 37一改 -->
                 </div>
             </div>
         </section>
