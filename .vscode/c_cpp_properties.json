@@ -18,8 +18,6 @@
                 "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Hash/src",
                 "/home/esther/Documents/cave-water-level-monitor2/.pio/libdeps/nodemcu-32s/AsyncTCP/src",
                 "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Network/src",
-                "/home/esther/Documents/cave-water-level-monitor2/.pio/libdeps/nodemcu-32s/LiquidCrystal_I2C",
-                "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                 "/home/esther/.platformio/packages/framework-arduinoespressif32-libs/esp32/include/newlib/platform_include",
                 "/home/esther/.platformio/packages/framework-arduinoespressif32-libs/esp32/include/freertos/config/include",
                 "/home/esther/.platformio/packages/framework-arduinoespressif32-libs/esp32/include/freertos/config/include/freertos",
@@ -371,6 +369,7 @@
                 "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Update/src",
                 "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/WebServer/src",
                 "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/WiFiProv/src",
+                "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                 "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Zigbee/src",
                 ""
             ],
@@ -387,8 +386,6 @@
                     "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Hash/src",
                     "/home/esther/Documents/cave-water-level-monitor2/.pio/libdeps/nodemcu-32s/AsyncTCP/src",
                     "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Network/src",
-                    "/home/esther/Documents/cave-water-level-monitor2/.pio/libdeps/nodemcu-32s/LiquidCrystal_I2C",
-                    "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                     "/home/esther/.platformio/packages/framework-arduinoespressif32-libs/esp32/include/newlib/platform_include",
                     "/home/esther/.platformio/packages/framework-arduinoespressif32-libs/esp32/include/freertos/config/include",
                     "/home/esther/.platformio/packages/framework-arduinoespressif32-libs/esp32/include/freertos/config/include/freertos",
@@ -740,6 +737,7 @@
                     "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Update/src",
                     "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/WebServer/src",
                     "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/WiFiProv/src",
+                    "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Wire/src",
                     "/home/esther/.platformio/packages/framework-arduinoespressif32/libraries/Zigbee/src",
                     ""
                 ]
