@@ -22,8 +22,8 @@ namespace {
 constexpr uint32_t TFMINI_BAUD = 115200;
 constexpr uint16_t MIN_STRENGTH = 100;
 constexpr uint16_t SATURATED_STRENGTH = 65535;
-constexpr uint32_t FRAME_TIMEOUT_MS = 100;
-constexpr uint32_t POWER_SETTLE_MS = 80;
+const uint32_t POWER_SETTLE_MS = 400;
+const uint32_t FRAME_TIMEOUT_MS = 500;
 constexpr int SAMPLE_COUNT = 5;  // Keep odd for a single middle value
 
 constexpr uint8_t LIDAR_5V_ON = HIGH;

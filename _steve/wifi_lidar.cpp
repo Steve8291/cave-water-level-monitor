@@ -17,8 +17,8 @@ const int BUILTIN_LED_PIN = LED_BUILTIN;           // Usually GPIO 2 on ESP32 bo
 const uint32_t TFMINI_BAUD = 115200;
 const uint16_t MIN_STRENGTH = 100;
 const uint16_t SATURATED_STRENGTH = 65535;
-const uint32_t FRAME_TIMEOUT_MS = 100;
-const uint32_t POWER_SETTLE_MS = 80;
+const uint32_t POWER_SETTLE_MS = 400;
+const uint32_t FRAME_TIMEOUT_MS = 500;
 const uint32_t ALIGN_POLL_MS = 200;
 const int SAMPLE_COUNT = 5;  // Keep odd for a single middle value
 

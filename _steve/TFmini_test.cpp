@@ -7,8 +7,8 @@ const int TFMINI_TX_PIN = 16;      // ESP32 TX2 -> TFmini Plus RX (white)
 const uint32_t TFMINI_BAUD = 115200;
 const uint16_t MIN_STRENGTH = 100;
 const uint16_t SATURATED_STRENGTH = 65535;
-const uint32_t POWER_SETTLE_MS = 100;
-const uint32_t FRAME_TIMEOUT_MS = 150;
+const uint32_t POWER_SETTLE_MS = 400;
+const uint32_t FRAME_TIMEOUT_MS = 500;
 const uint32_t LOOP_DELAY_MS = 2000;
 
 HardwareSerial tfSerial(2);
